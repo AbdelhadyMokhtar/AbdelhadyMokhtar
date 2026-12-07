@@ -1,16 +1,25 @@
-## Hi there 👋
+# عبد الهادي مختار
 
-<!--
-**AbdelhadyMokhtar/AbdelhadyMokhtar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ببني مواقع ثنائية اللغة (عربي أول + إنجليزي) للشركات الصغيرة — سريعة، RTL مظبوط، وبتشتغل من غير سيرفر ولا اشتراك شهري.
 
-Here are some ideas to get you started:
+بحب المشاريع اللي فيها حاجة عملية: حجز، طلب، أو تواصل مباشر — والموقع يوصّل العميل لواتساب برسالة جاهزة بدل ما يملأ فورم ومستني.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ديموات
+
+| الديمو | إيه ده | اللينك |
+| --- | --- | --- |
+| **عيادة بسمة** | موقع عيادة أسنان ٧ صفحات، حجز على واتساب بـ٤ خطوات | [clinic-demo](https://abdelhadymokhtar.github.io/clinic-demo/) |
+| **ليان** | قالب صالون وسبا ثنائي اللغة، حجز على واتساب | [layan-demo](https://abdelhadymokhtar.github.io/layan-demo/) |
+
+الاتنين ديمو — البيانات وهمية، ومفيش عميل حقيقي وراهم.
+
+## المهارات
+
+- HTML / CSS / JavaScript (بدون فريموورك، بدون build step)
+- تصميم عربي RTL وثنائي اللغة (تبديل لغة من غير إعادة تحميل)
+- تجربة استخدام ومحتوى عربي
+- نشر على GitHub Pages و Netlify
+
+## تواصل
+
+- واتساب: [+20 115 972 2749](https://wa.me/201159722749)
