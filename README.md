@@ -1,8 +1,10 @@
+<div dir="rtl">
+
 # عبد الهادي مختار
 
 ببني مواقع ثنائية اللغة (عربي أول + إنجليزي) للشركات الصغيرة — سريعة، RTL مظبوط، وبتشتغل من غير سيرفر ولا اشتراك شهري.
 
-بحب المشاريع اللي فيها حاجة عملية: حجز، طلب، أو تواصل مباشر — والموقع يوصّل العميل لواتساب برسالة جاهزة بدل ما يملأ فورم ومستني.
+بحب المشاريع اللي فيها حاجة عملية: حجز، طلب، أو تواصل مباشر — والموقع يوصّل العميل لواتساب برسالة جاهزة بدل ما يملأ فورم ويستنى.
 
 ## ديموات
 
@@ -22,4 +24,10 @@
 
 ## تواصل
 
-- واتساب: [+20 115 972 2749](https://wa.me/201159722749)
+- واتساب: <span dir="ltr">+20 115 972 2749</span>
+
+</div>
+
+---
+
+**English:** I build bilingual, Arabic-first websites for small businesses — static sites, correct RTL, WhatsApp booking instead of a booking system. The two demos above are demos: fictional data, no real client.
